@@ -5,6 +5,7 @@
   --rule: #e4e2de;
   --accent: #7a0019;
   --measure: 38rem;
+  --side: 15rem;
 }
 
 * { box-sizing: border-box; }
@@ -25,7 +26,7 @@ a:hover { text-decoration-thickness: 2px; }
 
 /* Masthead: name left, plain text nav right */
 .masthead {
-  max-width: calc(var(--measure) + 14rem);
+  max-width: calc(var(--measure) + var(--side) + 5rem);
   margin: 0 auto;
   padding: 2.2rem 1.5rem 0;
   display: flex;
@@ -42,7 +43,7 @@ a:hover { text-decoration-thickness: 2px; }
 .masthead nav a[aria-current] { border-bottom: 1px solid var(--ink); }
 
 main {
-  max-width: calc(var(--measure) + 14rem);
+  max-width: calc(var(--measure) + var(--side) + 5rem);
   margin: 0 auto;
   padding: 3.5rem 1.5rem 4rem;
 }
@@ -50,18 +51,21 @@ main {
 /* Home: affiliation in a narrow left column, bio in the reading column */
 .intro {
   display: grid;
-  grid-template-columns: 12rem minmax(0, var(--measure));
+  grid-template-columns: var(--side) minmax(0, var(--measure));
   gap: 2rem;
 }
-.intro aside { font-size: 0.85rem; color: var(--muted); line-height: 1.5; }
-.intro aside p { margin: 0 0 1rem; }
-.intro aside .title { color: var(--ink); }
-.intro aside ul { list-style: none; padding: 0; margin: 1.4rem 0 0; }
-.intro aside li { margin-bottom: 0.3rem; }
-.intro aside .affil-head { margin: 0 0 0.3rem; font-variant: small-caps; letter-spacing: 0.04em; }
-.intro aside ul.affil { margin: 0 0 1.4rem; display: block; }
-.intro aside ul.affil li { margin-bottom: 0.25rem; }
-.intro aside img { width: 100%; height: auto; margin-bottom: 1.2rem; }
+.intro aside { font-size: 0.85rem; color: var(--muted); line-height: 1.45; }
+.intro aside img { width: 100%; height: auto; margin-bottom: 1.4rem; }
+
+/* Roles: label flush left, details indented beneath */
+.intro aside dl.roles { margin: 0 0 1.4rem; }
+.intro aside dt { color: var(--ink); margin-top: 0.7rem; }
+.intro aside dt:first-child { margin-top: 0; }
+.intro aside dd { margin: 0.1rem 0 0 0.9rem; }
+.intro aside .primary { color: var(--ink); }
+
+.intro aside ul.links { list-style: none; padding: 0; margin: 0 0 1.8rem; }
+.intro aside ul.links li { margin-bottom: 0.3rem; }
 
 .prose { max-width: var(--measure); }
 .prose p { margin: 0 0 1.1rem; }
@@ -75,10 +79,10 @@ h2 { font-size: 1.05rem; font-weight: 600; margin: 2.4rem 0 0.8rem; }
 .prose li { margin-bottom: 0.9rem; }
 .prose li::marker { color: var(--muted); }
 
-.page { max-width: var(--measure); margin-left: 14rem; }
+.page { max-width: var(--measure); margin-left: calc(var(--side) + 2rem); }
 
 footer {
-  max-width: calc(var(--measure) + 14rem);
+  max-width: calc(var(--measure) + var(--side) + 5rem);
   margin: 0 auto;
   padding: 1.5rem 1.5rem 3rem;
   border-top: 1px solid var(--rule);
@@ -91,7 +95,7 @@ footer {
 @media (max-width: 760px) {
   html { font-size: 17px; }
   .intro { grid-template-columns: 1fr; gap: 1.2rem; }
-  .intro aside ul { display: flex; flex-wrap: wrap; gap: 0 1.2rem; margin-top: 0.6rem; }
+  .intro aside ul.links { display: flex; flex-wrap: wrap; gap: 0 1.2rem; }
   .intro aside img { max-width: 9rem; }
   .page { margin-left: 0; }
   main { padding-top: 2.5rem; }
