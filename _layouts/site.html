@@ -16,6 +16,7 @@
     <nav>
       {% assign here = page.url %}
       <a href="{{ '/' | relative_url }}"{% if here == '/' %} aria-current="page"{% endif %}>About</a>
+      <a href="{{ '/research' | relative_url }}"{% if here contains 'research' %} aria-current="page"{% endif %}>Research</a>
       <a href="{{ '/prospective_students' | relative_url }}"{% if here contains 'prospective' %} aria-current="page"{% endif %}>Students</a>
       <a href="{{ '/personal' | relative_url }}"{% if here contains 'personal' %} aria-current="page"{% endif %}>Personal</a>
     </nav>

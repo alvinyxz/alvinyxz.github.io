@@ -69,7 +69,7 @@ main {
 
 /* Affiliations under the bio: label column, then names. Links look like plain text until hovered. */
 .affiliations { margin: 2.4rem 0 0; padding-top: 1.6rem; border-top: 1px solid var(--rule); font-size: 0.9rem; line-height: 1.5; }
-.affiliations > div { display: grid; grid-template-columns: 9rem minmax(0, 1fr); margin-bottom: 0.7rem; }
+.affiliations > div { display: grid; grid-template-columns: 11rem minmax(0, 1fr); margin-bottom: 0.7rem; }
 .affiliations dt { color: var(--muted); }
 .affiliations dd { grid-column: 2; margin: 0 0 0.2rem; }
 .affiliations a { color: inherit; text-decoration: none; }
@@ -88,6 +88,16 @@ h2 { font-size: 1.05rem; font-weight: 600; margin: 2.4rem 0 0.8rem; }
 .prose li::marker { color: var(--muted); }
 
 .page { max-width: var(--measure); margin-left: calc(var(--side) + 2rem); }
+
+/* Research: figure-first paper grid, no boxes or shadows */
+.papers { margin-top: 3rem; padding-top: 0.5rem; border-top: 1px solid var(--rule); }
+.papers h2 { margin: 1.4rem 0 1.4rem; }
+.paper-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 2.2rem 1.8rem; }
+.paper { color: var(--ink); text-decoration: none; }
+.paper img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: contain; border: 1px solid var(--rule); margin-bottom: 0.7rem; }
+.paper-title { display: block; font-weight: 600; font-size: 0.95rem; line-height: 1.35; }
+.paper-venue { display: block; margin-top: 0.25rem; font-size: 0.85rem; color: var(--muted); }
+.paper:hover .paper-title, .paper:focus-visible .paper-title { text-decoration: underline; }
 
 footer {
   max-width: calc(var(--measure) + var(--side) + 5rem);
