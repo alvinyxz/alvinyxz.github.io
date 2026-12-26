@@ -1,6 +1,6 @@
 ---
 title: Advising
-permalink: /prospective_students
+permalink: /advising
 ---
 <div class="page prose" markdown="1">
 
