@@ -4,7 +4,7 @@
   year: 2026
   url: https://doi.org/10.1016/j.pubrev.2026.102715
   image: csa-csr.webp
-  alt: "Research topics arranged on a spectrum from corporate social advocacy to corporate social responsibility"
+  alt: "Affinity of public relations research topics with corporate social advocacy and corporate social responsibility"
 - title: "Network analysis in advertising research, reimagined: A methodological catalyst for structural and institutional insight"
   venue: "Journal of Advertising"
   year: 2026
@@ -34,7 +34,7 @@
   year: 2025
   url: https://doi.org/10.1177/14614448231196863
   image: puzzle-misinformation.webp
-  alt: "Density of news domains by ideology, with major outlets marked"
+  alt: "Four panels describing panelists' visits to news and unreliable news pages"
 - title: "Lower quantity, higher quality: Auditing news content and user perceptions on Twitter/X algorithmic versus chronological timelines"
   venue: "Proceedings of the ACM on Human-Computer Interaction (CSCW)"
   year: 2024
@@ -53,12 +53,6 @@
   url: https://doi.org/10.1080/00913367.2024.2403613
   image: behavioral-tracking.webp
   alt: "Researcher and participant screens from a behavioral tracking tool"
-- title: "Sharing is caring? How moral foundation frames drive the sharing of corrective messages and misinformation about COVID-19 vaccines"
-  venue: "Journal of Computational Social Science"
-  year: 2024
-  url: https://doi.org/10.1007/s42001-024-00320-4
-  image: moral-foundations.webp
-  alt: "Dense semantic network of COVID-19 vaccine messages"
 - title: "To share or not to share: Examining social media in public relations scholarship"
   venue: "International Journal of Strategic Communication"
   year: 2024
