@@ -1,5 +1,5 @@
 ---
-title: Prospective students
+title: Advising
 permalink: /prospective_students
 ---
 <div class="page prose" markdown="1">
