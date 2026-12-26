@@ -84,7 +84,6 @@ footer {
   display: flex;
   justify-content: space-between;
 }
-footer .quiet { color: var(--rule); text-decoration: none; }
 
 @media (max-width: 760px) {
   html { font-size: 17px; }
