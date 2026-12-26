@@ -51,7 +51,7 @@ My earlier work developed computational strategic communication as a research ar
   <div>
     <dt>Special Issues Edited</dt>
     <dd>Generative AI, <em>Computational Communication Research</em></dd>
-    <dd>Computational strategic communication, <em>Public Relations Review</em></dd>
+    <dd>Computational Strategic Communication, <em>Public Relations Review</em></dd>
   </div>
   <div>
     <dt>Education</dt>
