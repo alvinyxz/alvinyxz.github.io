@@ -50,8 +50,8 @@ My earlier work developed computational strategic communication as a research ar
   </div>
   <div>
     <dt>Special Issues Edited</dt>
-    <dd>Generative AI, <a href="https://www.aup-online.com/content/journals/26659085"><em>Computational Communication Research</em></a></dd>
-    <dd>Computational Strategic Communication, <a href="https://www.sciencedirect.com/journal/public-relations-review"><em>Public Relations Review</em></a></dd>
+    <dd><a href="https://doi.org/10.5117/CCR2026.2.1.ZHOU">Generative AI, <em>Computational Communication Research</em></a></dd>
+    <dd><a href="https://doi.org/10.1016/j.pubrev.2024.102496">Computational Strategic Communication, <em>Public Relations Review</em></a></dd>
   </div>
   <div>
     <dt>Education</dt>
