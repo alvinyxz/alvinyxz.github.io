@@ -58,6 +58,9 @@ main {
 .intro aside .title { color: var(--ink); }
 .intro aside ul { list-style: none; padding: 0; margin: 1.4rem 0 0; }
 .intro aside li { margin-bottom: 0.3rem; }
+.intro aside .affil-head { margin: 0 0 0.3rem; font-variant: small-caps; letter-spacing: 0.04em; }
+.intro aside ul.affil { margin: 0 0 1.4rem; display: block; }
+.intro aside ul.affil li { margin-bottom: 0.25rem; }
 .intro aside img { width: 100%; height: auto; margin-bottom: 1.2rem; }
 
 .prose { max-width: var(--measure); }

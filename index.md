@@ -7,9 +7,17 @@ description: Alvin Zhou is an assistant professor at the Hubbard School of Journ
 <aside>
   <img src="/assets/headshot.jpg" alt="Alvin Zhou" width="400" height="400">
   <p class="title">Assistant Professor<br>Hubbard School of Journalism and Mass Communication<br>University of Minnesota</p>
-  <p>Co-director, AI and Media (AIM) Lab</p>
+  <p>Co-director, AI and Media (AIM) Lab<br>Core member, UMN AI Hub</p>
+  <p class="affil-head">Affiliated with</p>
+  <ul class="affil">
+    <li>Center for the Study of Political Psychology</li>
+    <li>Minnesota Journalism Center</li>
+    <li>School of Statistics</li>
+    <li>Asian American Studies</li>
+    <li>Minnesota Computational Advertising Lab</li>
+  </ul>
   <ul>
-    <li><a href="https://z.umn.edu/Alvin_CV">Curriculum vitae</a></li>
+    <li><a href="https://z.umn.edu/Alvin_CV">Curriculum Vitae</a></li>
     <li><a href="https://scholar.google.com/citations?user=_gHXwrsAAAAJ">Google Scholar</a></li>
     <li><a href="https://cla.umn.edu/about/directory/profile/alvinyxz">Faculty page</a></li>
   </ul>
