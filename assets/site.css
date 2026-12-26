@@ -4,8 +4,11 @@
   --muted: #6b6b6b;
   --rule: #e4e2de;
   --accent: #7a0019;
-  --measure: 38rem;
+  --measure: 42.7rem;
   --side: 12rem;
+  /* Three text sizes for the whole site: page titles, text, and small text */
+  --title: 1.4rem;
+  --small: 0.9rem;
 }
 
 * { box-sizing: border-box; }
@@ -35,8 +38,8 @@ a:hover { text-decoration-thickness: 2px; }
   align-items: baseline;
   justify-content: space-between;
 }
-.masthead .name { color: var(--ink); text-decoration: none; font-weight: 600; font-size: 1.05rem; }
-.masthead nav { display: flex; gap: 1.4rem; font-size: 0.9rem; }
+.masthead .name { color: var(--ink); text-decoration: none; font-weight: 600; }
+.masthead nav { display: flex; gap: 1.4rem; font-size: var(--small); }
 .masthead nav a { color: var(--muted); text-decoration: none; }
 .masthead nav a:hover,
 .masthead nav a[aria-current] { color: var(--ink); }
@@ -54,7 +57,7 @@ main {
   grid-template-columns: var(--side) minmax(0, var(--measure));
   gap: 2rem;
 }
-.intro aside { font-size: 0.85rem; color: var(--muted); line-height: 1.45; }
+.intro aside { font-size: var(--small); color: var(--muted); line-height: 1.45; }
 .intro aside img { width: 100%;  height: auto; margin-bottom: 1.4rem; }
 
 /* Roles: label flush left, details indented beneath */
@@ -68,7 +71,7 @@ main {
 .intro aside ul.links li { margin-bottom: 0.3rem; }
 
 /* Affiliations under the bio: label column, then names. Links look like plain text until hovered. */
-.affiliations { margin: 2.4rem 0 0; padding-top: 1.6rem; border-top: 1px solid var(--rule); font-size: 0.9rem; line-height: 1.5; }
+.affiliations { margin: 2.4rem 0 0; padding-top: 1.6rem; border-top: 1px solid var(--rule); font-size: var(--small); line-height: 1.5; }
 .affiliations > div { display: grid; grid-template-columns: 11rem minmax(0, 1fr); margin-bottom: 0.7rem; }
 .affiliations dt { color: var(--muted); }
 .affiliations dd { grid-column: 2; margin: 0 0 0.2rem; }
@@ -77,10 +80,9 @@ main {
 
 .prose { max-width: var(--measure); }
 .prose p { margin: 0 0 1.1rem; }
-.prose .lede { font-size: 1.2rem; line-height: 1.5; margin-bottom: 1.6rem; }
 
-h1 { font-size: 1.6rem; font-weight: 600; line-height: 1.25; margin: 0 0 1.6rem; }
-h2 { font-size: 1.05rem; font-weight: 600; margin: 2.4rem 0 0.8rem; }
+h1 { font-size: var(--title); font-weight: 600; line-height: 1.25; margin: 0 0 1.6rem; }
+h2 { font-size: 1rem; font-weight: 600; margin: 2.4rem 0 0.8rem; }
 
 /* Plain lists for the students and personal pages */
 .prose ul { padding-left: 1.1rem; margin: 0 0 1.2rem; }
@@ -92,12 +94,12 @@ h2 { font-size: 1.05rem; font-weight: 600; margin: 2.4rem 0 0.8rem; }
 /* Research: figure-first paper grid, no boxes or shadows */
 .papers { margin-top: 3rem; padding-top: 0.5rem; border-top: 1px solid var(--rule); }
 .papers h2 { margin: 1.4rem 0 0.3rem; }
-.papers-note { margin: 0 0 1.6rem; font-size: 0.9rem; color: var(--muted); }
+.papers-note { margin: 0 0 1.6rem; font-size: var(--small); color: var(--muted); }
 .paper-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 2.2rem 1.8rem; }
 .paper { color: var(--ink); text-decoration: none; }
 .paper img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: contain; border: 1px solid var(--rule); margin-bottom: 0.7rem; }
-.paper-title { display: block; font-weight: 600; font-size: 0.95rem; line-height: 1.35; }
-.paper-venue { display: block; margin-top: 0.25rem; font-size: 0.85rem; color: var(--muted); }
+.paper-title { display: block; font-weight: 600; font-size: var(--small); line-height: 1.35; }
+.paper-venue { display: block; margin-top: 0.25rem; font-size: var(--small); color: var(--muted); }
 .paper:hover .paper-title, .paper:focus-visible .paper-title { text-decoration: underline; }
 
 @media (max-width: 800px) {

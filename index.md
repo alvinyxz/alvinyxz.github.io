@@ -20,9 +20,9 @@ description: Alvin Zhou is an assistant professor at the Hubbard School of Journ
 
 <div class="prose" markdown="1">
 
-<p class="lede">I am the co-director of the AI and Media (AIM) Lab and an assistant professor at the Hubbard School of Journalism and Mass Communication at the University of Minnesota Twin Cities. I study generative AI, computational social science, and strategic communication.</p>
+<p>I am the co-director of the AI and Media (AIM) Lab and an assistant professor at the Hubbard School of Journalism and Mass Communication at the University of Minnesota Twin Cities. I study generative AI, computational social science, and strategic communication.</p>
 
-My earlier work developed computational strategic communication as a research area, using computational methods and causal inference to study how organizations engage stakeholders and build relationships with their publics. My current work examines how AI enters the communication ecosystem and affects organizations, individuals, and platforms differently. More on the [Research](/research) page.
+My earlier work developed computational strategic communication as a research area, using computational methods and causal inference to study how organizations engage stakeholders and build relationships with their publics. My current work examines how AI enters the communication ecosystem and affects organizations, individuals, and platforms differently.
 
 <dl class="affiliations">
   <div>
