@@ -1,7 +1,127 @@
 # One entry per paper, in display order. Figures go in assets/papers/.
-# - title: "Paper title"
-#   venue: Journal of Communication
-#   year: 2026
-#   url: https://doi.org/...
-#   image: short-name.png
-#   alt: "What the figure shows"
+- title: "Corporate social responsibility (CSR) versus corporate social advocacy (CSA): Conceptual boundaries, distinct roots, and growing convergence revealed by topic modeling and word embedding"
+  venue: "Public Relations Review"
+  year: 2026
+  url: https://doi.org/10.1016/j.pubrev.2026.102715
+  image: csa-csr.webp
+  alt: "Research topics arranged on a spectrum from corporate social advocacy to corporate social responsibility"
+- title: "Network analysis in advertising research, reimagined: A methodological catalyst for structural and institutional insight"
+  venue: "Journal of Advertising"
+  year: 2026
+  url: https://doi.org/10.1080/00913367.2026.2672851
+  image: network-advertising.webp
+  alt: "Networks linking brands and influencers, projected into brand-only and influencer-only networks"
+- title: "Designed for discourse: How reactions and replies create trade-offs in political participation"
+  venue: "Journal of Computer-Mediated Communication"
+  year: 2026
+  url: https://doi.org/10.1093/jcmc/zmag008
+  image: designed-for-discourse.webp
+  alt: "Diagram of a message reply tree and the conversation network it forms"
+- title: "Articulating a center: An analysis of the strategic management paradigm in public relations"
+  venue: "Journal of Public Relations Research"
+  year: 2026
+  url: https://doi.org/10.1080/1062726X.2026.2629389
+  image: strategic-management.webp
+  alt: "Network of public relations research areas around strategic management"
+- title: "Generative AI outperforms humans in social media engagement: Evidence from GPT-4 and the FIIT model"
+  venue: "Public Relations Review"
+  year: 2025
+  url: https://doi.org/10.1016/j.pubrev.2025.102643
+  image: genai-engagement.webp
+  alt: "Research design comparing original, ChatGPT-enhanced, and human-rewritten tweets"
+- title: "The puzzle of misinformation: Exposure to unreliable content in the United States is higher among the better informed"
+  venue: "New Media & Society"
+  year: 2025
+  url: https://doi.org/10.1177/14614448231196863
+  image: puzzle-misinformation.webp
+  alt: "Density of news domains by ideology, with major outlets marked"
+- title: "Lower quantity, higher quality: Auditing news content and user perceptions on Twitter/X algorithmic versus chronological timelines"
+  venue: "Proceedings of the ACM on Human-Computer Interaction (CSCW)"
+  year: 2024
+  url: https://doi.org/10.1145/3687046
+  image: timeline-audit.webp
+  alt: "Tweets seen and engaged with under algorithmic and chronological timelines"
+- title: "Politicization of science in COVID-19 vaccine communication: Comparing US politicians, medical experts, and government agencies"
+  venue: "Political Communication"
+  year: 2024
+  url: https://doi.org/10.1080/10584609.2023.2201184
+  image: politicization-science.webp
+  alt: "Semantic networks and daily mentions for political, government, and medical posts about vaccines"
+- title: "User-centric behavioral tracking: Lessons from three case studies with do-it-yourself computational pipelines"
+  venue: "Journal of Advertising"
+  year: 2024
+  url: https://doi.org/10.1080/00913367.2024.2403613
+  image: behavioral-tracking.webp
+  alt: "Researcher and participant screens from a behavioral tracking tool"
+- title: "Sharing is caring? How moral foundation frames drive the sharing of corrective messages and misinformation about COVID-19 vaccines"
+  venue: "Journal of Computational Social Science"
+  year: 2024
+  url: https://doi.org/10.1007/s42001-024-00320-4
+  image: moral-foundations.webp
+  alt: "Dense semantic network of COVID-19 vaccine messages"
+- title: "To share or not to share: Examining social media in public relations scholarship"
+  venue: "International Journal of Strategic Communication"
+  year: 2024
+  url: https://doi.org/10.1080/1553118X.2024.2377989
+  image: social-media-pr.webp
+  alt: "Network of social media topics in public relations scholarship"
+- title: "Exploring public relations research topics and inter-cluster dynamics through computational modeling (2010-2020): A study based on two SSCI journals"
+  venue: "Journal of Public Relations Research"
+  year: 2023
+  url: https://doi.org/10.1080/1062726X.2023.2180373
+  image: pr-research-map.webp
+  alt: "Network of public relations research clusters with strategic management at the center"
+- title: "Finding the path beyond reputation repair: A structural topic modeling analysis of the crisis communication paradigm in public relations"
+  venue: "Public Relations Review"
+  year: 2023
+  url: https://doi.org/10.1016/j.pubrev.2023.102349
+  image: crisis-paradigm.webp
+  alt: "Network of crisis communication topics around SCCT and social media"
+- title: "Mobilizing media attention in the era of networked publics: A contentious publicness framework"
+  venue: "Journal of Broadcasting & Electronic Media"
+  year: 2023
+  url: https://doi.org/10.1080/08838151.2023.2251631
+  image: networked-publics.webp
+  alt: "Word clouds for four topics about Hong Kong protests and police"
+- title: "Computer mediation vs. dialogic communication: How media affordances affect organization-public relationship building"
+  venue: "Public Relations Review"
+  year: 2022
+  url: https://doi.org/10.1016/j.pubrev.2022.102176
+  image: media-affordances.webp
+  alt: "Correlation matrix of media affordances and dialogic communication measures"
+- title: "Beyond anonymity: Network affordances, under deindividuation, improve social media discussion quality"
+  venue: "Journal of Computer-Mediated Communication"
+  year: 2022
+  url: https://doi.org/10.1093/jcmc/zmab019
+  image: beyond-anonymity.webp
+  alt: "Message rationality by profile and party ID visibility"
+- title: "Hashtag activism and connective action: A case study of #HongKongPoliceBrutality"
+  venue: "Telematics and Informatics"
+  year: 2021
+  url: https://doi.org/10.1016/j.tele.2021.101600
+  image: hashtag-hongkong.webp
+  alt: "Colorful retweet network of Hong Kong protest accounts"
+- title: "The battleground of COVID-19 vaccine misinformation on Facebook: Fact checkers vs. misinformation spreaders"
+  venue: "Harvard Kennedy School Misinformation Review"
+  year: 2021
+  url: https://doi.org/10.37016/mr-2020-78
+  image: vaccine-misinformation.webp
+  alt: "Network of Facebook accounts connecting vaccine misinformation themes"
+- title: "Communicating corporate LGBTQ advocacy: A computational comparison of the global CSR discourse"
+  venue: "Public Relations Review"
+  year: 2021
+  url: https://doi.org/10.1016/j.pubrev.2021.102061
+  image: lgbtq-advocacy.webp
+  alt: "Semantic network of corporate LGBTQ advocacy"
+- title: "Brevity is the soul of Twitter: The constraint affordance and political discussion"
+  venue: "Journal of Communication"
+  year: 2019
+  url: https://doi.org/10.1093/joc/jqz023
+  image: brevity-twitter.webp
+  alt: "Daily trends in incivility before and after Twitter doubled its character limit"
+- title: "Bring publics back into networked public relations research: A dual-projection approach for network ecology"
+  venue: "Public Relations Review"
+  year: 2019
+  url: https://doi.org/10.1016/j.pubrev.2019.03.004
+  image: network-ecology.webp
+  alt: "Network of LGBTQ advocacy groups by shared publics, centered on HRC and GLAAD"
