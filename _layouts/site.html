@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title and page.title != "Home" %}{{ page.title }} · {% endif %}Alvin Zhou</title>
+<meta name="description" content="{{ page.description | default: site.description }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+</head>
+<body>
+  <header class="masthead">
+    <a class="name" href="{{ '/' | relative_url }}">Alvin Zhou</a>
+    <nav>
+      {% assign here = page.url %}
+      <a href="{{ '/' | relative_url }}"{% if here == '/' %} aria-current="page"{% endif %}>About</a>
+      <a href="{{ '/prospective_students' | relative_url }}"{% if here contains 'prospective' %} aria-current="page"{% endif %}>Students</a>
+      <a href="{{ '/personal' | relative_url }}"{% if here contains 'personal' %} aria-current="page"{% endif %}>Personal</a>
+      <a href="https://z.umn.edu/Alvin_CV">CV</a>
+    </nav>
+  </header>
+
+  <main>
+    {{ content }}
+  </main>
+
+  <footer>
+    <span>University of Minnesota, Twin Cities</span>
+    <a class="quiet" href="{{ '/churning.html' | relative_url }}" aria-label="C">·</a>
+  </footer>
+</body>
+</html>

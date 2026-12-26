@@ -1,17 +1,18 @@
-title: alvinyxz
-# No theme — using a custom _layouts/default.html.
+title: Alvin Zhou
+description: Assistant professor at the Hubbard School of Journalism and Mass Communication, University of Minnesota.
 theme: null
 
-# Default layout: any page without explicit front matter still uses this.
+# Every page uses the academic layout unless it says otherwise.
+# churning.html has no front matter, so Jekyll copies it untouched.
 defaults:
   - scope:
       path: ""
     values:
-      layout: default
+      layout: site
 
-# README.md is the homepage source — keep it in the published site.
-# Excludes below are publish-side tooling that doesn't belong on the site.
+# Repo tooling and docs that don't belong on the site.
 exclude:
+  - README.md
   - build.py
   - publish.sh
   - cards.md
@@ -20,7 +21,3 @@ exclude:
   - package-lock.json
   - .gitignore
   - .DS_Store
-
-# Without this, Jekyll wouldn't expose README.md as a page.
-include:
-  - README.md

@@ -1,0 +1,96 @@
+/* One serif family, one accent (UMN maroon), one column. */
+:root {
+  --ink: #1b1b1b;
+  --muted: #6b6b6b;
+  --rule: #e4e2de;
+  --accent: #7a0019;
+  --measure: 38rem;
+}
+
+* { box-sizing: border-box; }
+
+html { font-size: 18px; }
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: #fff;
+  font-family: "Source Serif 4", Georgia, serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--accent); text-underline-offset: 0.15em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+
+/* Masthead: name left, plain text nav right */
+.masthead {
+  max-width: calc(var(--measure) + 14rem);
+  margin: 0 auto;
+  padding: 2.2rem 1.5rem 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 2rem;
+  align-items: baseline;
+  justify-content: space-between;
+}
+.masthead .name { color: var(--ink); text-decoration: none; font-weight: 600; font-size: 1.05rem; }
+.masthead nav { display: flex; gap: 1.4rem; font-size: 0.9rem; }
+.masthead nav a { color: var(--muted); text-decoration: none; }
+.masthead nav a:hover,
+.masthead nav a[aria-current] { color: var(--ink); }
+.masthead nav a[aria-current] { border-bottom: 1px solid var(--ink); }
+
+main {
+  max-width: calc(var(--measure) + 14rem);
+  margin: 0 auto;
+  padding: 3.5rem 1.5rem 4rem;
+}
+
+/* Home: affiliation in a narrow left column, bio in the reading column */
+.intro {
+  display: grid;
+  grid-template-columns: 12rem minmax(0, var(--measure));
+  gap: 2rem;
+}
+.intro aside { font-size: 0.85rem; color: var(--muted); line-height: 1.5; }
+.intro aside p { margin: 0 0 1rem; }
+.intro aside .title { color: var(--ink); }
+.intro aside ul { list-style: none; padding: 0; margin: 1.4rem 0 0; }
+.intro aside li { margin-bottom: 0.3rem; }
+.intro aside img { width: 100%; height: auto; margin-bottom: 1.2rem; filter: grayscale(15%); }
+
+.prose { max-width: var(--measure); }
+.prose p { margin: 0 0 1.1rem; }
+.prose .lede { font-size: 1.2rem; line-height: 1.5; margin-bottom: 1.6rem; }
+
+h1 { font-size: 1.6rem; font-weight: 600; line-height: 1.25; margin: 0 0 1.6rem; }
+h2 { font-size: 1.05rem; font-weight: 600; margin: 2.4rem 0 0.8rem; }
+
+/* Plain lists for the students and personal pages */
+.prose ul { padding-left: 1.1rem; margin: 0 0 1.2rem; }
+.prose li { margin-bottom: 0.9rem; }
+.prose li::marker { color: var(--muted); }
+
+.page { max-width: var(--measure); margin-left: 14rem; }
+
+footer {
+  max-width: calc(var(--measure) + 14rem);
+  margin: 0 auto;
+  padding: 1.5rem 1.5rem 3rem;
+  border-top: 1px solid var(--rule);
+  font-size: 0.8rem;
+  color: var(--muted);
+  display: flex;
+  justify-content: space-between;
+}
+footer .quiet { color: var(--rule); text-decoration: none; }
+
+@media (max-width: 760px) {
+  html { font-size: 17px; }
+  .intro { grid-template-columns: 1fr; gap: 1.2rem; }
+  .intro aside ul { display: flex; flex-wrap: wrap; gap: 0 1.2rem; margin-top: 0.6rem; }
+  .intro aside img { max-width: 9rem; }
+  .page { margin-left: 0; }
+  main { padding-top: 2.5rem; }
+}
