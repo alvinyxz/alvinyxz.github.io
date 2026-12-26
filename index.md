@@ -16,18 +16,6 @@ description: Alvin Zhou is an assistant professor at the Hubbard School of Journ
     <li><a href="https://scholar.google.com/citations?user=_gHXwrsAAAAJ">Google Scholar</a></li>
     <li><a href="https://cla.umn.edu/about/directory/profile/alvinyxz">Faculty Page</a></li>
   </ul>
-  <dl class="roles">
-    <dt>Co-Director</dt>
-    <dd>AI and Media (AIM) Lab</dd>
-    <dt>Core Member</dt>
-    <dd>UMN AI Hub</dd>
-    <dt>Affiliated With</dt>
-    <dd>Center for the Study of Political Psychology</dd>
-    <dd>Minnesota Journalism Center</dd>
-    <dd>School of Statistics</dd>
-    <dd>Asian American Studies</dd>
-    <dd>Minnesota Computational Advertising Lab</dd>
-  </dl>
 </aside>
 
 <div class="prose" markdown="1">
@@ -45,6 +33,25 @@ My work has appeared in general communication journals (*New Media & Society*, *
 I enjoy working with students and collaborators who bring solid project management and programming skills, test big ideas with social-theoretical or applied stakes, and appreciate intuitive and clever research designs.
 
 I received my Ph.D. in Communication from the Annenberg School at the University of Pennsylvania. Before that, I earned an M.A. in Statistics and Data Science from the Wharton School and an M.A. in Strategic Public Relations from USC Annenberg. I graduated from Tsinghua University with dual bachelor's degrees in Mechanical Engineering and Journalism.
+
+<dl class="affiliations">
+  <div>
+    <dt>Co-Director</dt>
+    <dd>AI and Media (AIM) Lab</dd>
+  </div>
+  <div>
+    <dt>Core Member</dt>
+    <dd><a href="https://ai.umn.edu/">UMN AI Hub</a></dd>
+  </div>
+  <div>
+    <dt>Affiliated With</dt>
+    <dd><a href="https://cla.umn.edu/political-psychology">Center for the Study of Political Psychology</a></dd>
+    <dd><a href="https://hubbardschool.umn.edu/minnesota-journalism-center">Minnesota Journalism Center</a></dd>
+    <dd><a href="https://cla.umn.edu/statistics">School of Statistics</a></dd>
+    <dd><a href="https://cla.umn.edu/asianamerican">Asian American Studies</a></dd>
+    <dd><a href="https://mcal.umn.edu/">Minnesota Computational Advertising Lab</a></dd>
+  </div>
+</dl>
 
 </div>
 </div>

@@ -5,7 +5,7 @@
   --rule: #e4e2de;
   --accent: #7a0019;
   --measure: 38rem;
-  --side: 19rem;
+  --side: 12rem;
 }
 
 * { box-sizing: border-box; }
@@ -55,7 +55,7 @@ main {
   gap: 2rem;
 }
 .intro aside { font-size: 0.85rem; color: var(--muted); line-height: 1.45; }
-.intro aside img { width: 100%; max-width: 15rem; height: auto; margin-bottom: 1.4rem; }
+.intro aside img { width: 100%;  height: auto; margin-bottom: 1.4rem; }
 
 /* Roles: label flush left, details indented beneath */
 .intro aside dl.roles { margin: 0 0 1.4rem; }
@@ -66,6 +66,14 @@ main {
 
 .intro aside ul.links { list-style: none; padding: 0; margin: 0 0 1.8rem; }
 .intro aside ul.links li { margin-bottom: 0.3rem; }
+
+/* Affiliations under the bio: label column, then names. Links look like plain text until hovered. */
+.affiliations { margin: 2.4rem 0 0; padding-top: 1.6rem; border-top: 1px solid var(--rule); font-size: 0.9rem; line-height: 1.5; }
+.affiliations > div { display: grid; grid-template-columns: 9rem minmax(0, 1fr); margin-bottom: 0.7rem; }
+.affiliations dt { color: var(--muted); }
+.affiliations dd { grid-column: 2; margin: 0 0 0.2rem; }
+.affiliations a { color: inherit; text-decoration: none; }
+.affiliations a:hover, .affiliations a:focus-visible { text-decoration: underline; }
 
 .prose { max-width: var(--measure); }
 .prose p { margin: 0 0 1.1rem; }
@@ -92,11 +100,17 @@ footer {
   justify-content: space-between;
 }
 
-@media (max-width: 960px) {
+@media (max-width: 800px) {
   html { font-size: 17px; }
   .intro { grid-template-columns: 1fr; gap: 1.2rem; }
   .intro aside ul.links { display: flex; flex-wrap: wrap; gap: 0 1.2rem; }
   .intro aside img { max-width: 9rem; }
   .page { margin-left: 0; }
   main { padding-top: 2.5rem; }
+}
+
+/* Phones: affiliation labels sit above the names, which are indented */
+@media (max-width: 520px) {
+  .affiliations > div { display: block; }
+  .affiliations dd { margin-left: 0.9rem; }
 }
