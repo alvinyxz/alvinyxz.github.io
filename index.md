@@ -44,7 +44,9 @@ My earlier work examined the intersection of the latter two, and my current work
   <div>
     <dt>Editorial Boards</dt>
     <dd><em>Journal of Communication</em></dd>
-    <dd>Flagship journals in advertising, public relations, and organizational communication</dd>
+    <dd><em>Journal of Advertising</em></dd>
+    <dd><em>Journal of Public Relations Research</em></dd>
+    <dd><em>Management Communication Quarterly</em></dd>
   </div>
   <div>
     <dt>Special Issues Edited</dt>

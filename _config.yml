@@ -13,6 +13,7 @@ defaults:
 # Repo tooling and docs that don't belong on the site.
 exclude:
   - README.md
+  - Zhou_CV
   - build.py
   - publish.sh
   - cards.md
