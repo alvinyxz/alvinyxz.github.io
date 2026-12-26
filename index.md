@@ -22,7 +22,7 @@ description: Alvin Zhou is an assistant professor at the Hubbard School of Journ
 
 <p class="lede">I am the co-director of the AI and Media (AIM) Lab and an assistant professor at the Hubbard School of Journalism and Mass Communication at the University of Minnesota Twin Cities. I study generative AI, computational social science, and strategic communication.</p>
 
-My earlier work developed computational strategic communication as a research area, using computational methods and causal inference to study how organizations engage stakeholders and build relationships with their publics. My current work focuses on generative AI: which messages it privileges, which organizations it benefits, and how it reshapes what individuals encounter. More on the [Research](/research) page.
+My earlier work developed computational strategic communication as a research area, using computational methods and causal inference to study how organizations engage stakeholders and build relationships with their publics. My current work examines how AI enters the communication ecosystem and affects organizations, individuals, and platforms differently. More on the [Research](/research) page.
 
 <dl class="affiliations">
   <div>
@@ -43,23 +43,23 @@ My earlier work developed computational strategic communication as a research ar
   </div>
   <div>
     <dt>Editorial Boards</dt>
-    <dd><em>Journal of Communication</em></dd>
-    <dd><em>Journal of Advertising</em></dd>
-    <dd><em>Journal of Public Relations Research</em></dd>
-    <dd><em>Management Communication Quarterly</em></dd>
+    <dd><a href="https://academic.oup.com/joc"><em>Journal of Communication</em></a></dd>
+    <dd><a href="https://www.tandfonline.com/journals/ujoa20"><em>Journal of Advertising</em></a></dd>
+    <dd><a href="https://www.tandfonline.com/journals/hprr20"><em>Journal of Public Relations Research</em></a></dd>
+    <dd><a href="https://journals.sagepub.com/home/mcq"><em>Management Communication Quarterly</em></a></dd>
   </div>
   <div>
     <dt>Special Issues Edited</dt>
-    <dd>Generative AI, <em>Computational Communication Research</em></dd>
-    <dd>Computational Strategic Communication, <em>Public Relations Review</em></dd>
+    <dd>Generative AI, <a href="https://www.aup-online.com/content/journals/26659085"><em>Computational Communication Research</em></a></dd>
+    <dd>Computational Strategic Communication, <a href="https://www.sciencedirect.com/journal/public-relations-review"><em>Public Relations Review</em></a></dd>
   </div>
   <div>
     <dt>Education</dt>
-    <dd>Ph.D., Communication, UPenn Annenberg</dd>
-    <dd>M.A., Statistics and Data Science, Wharton School</dd>
-    <dd>M.A., Strategic Public Relations, USC Annenberg</dd>
-    <dd>B.Eng., Mechanical Engineering, Tsinghua University</dd>
-    <dd>B.A., Journalism, Tsinghua University</dd>
+    <dd>Ph.D., Communication, <a href="https://www.asc.upenn.edu/">UPenn Annenberg</a></dd>
+    <dd>M.A., Statistics and Data Science, <a href="https://statistics.wharton.upenn.edu/">Wharton School</a></dd>
+    <dd>M.A., Strategic Public Relations, <a href="https://annenberg.usc.edu/">USC Annenberg</a></dd>
+    <dd>B.Eng., Mechanical Engineering, <a href="https://me.tsinghua.edu.cn/en/index.htm">Tsinghua University</a></dd>
+    <dd>B.A., Journalism, <a href="https://www.tsjc.tsinghua.edu.cn/en/">Tsinghua University</a></dd>
   </div>
 </dl>
 
