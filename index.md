@@ -5,6 +5,7 @@ description: Alvin Zhou is an assistant professor at the Hubbard School of Journ
 ---
 <div class="intro">
 <aside>
+  <img src="/assets/headshot.jpg" alt="Alvin Zhou" width="400" height="400">
   <p class="title">Assistant Professor<br>Hubbard School of Journalism and Mass Communication<br>University of Minnesota</p>
   <p>Co-director, AI and Media (AIM) Lab</p>
   <ul>

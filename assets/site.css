@@ -58,7 +58,7 @@ main {
 .intro aside .title { color: var(--ink); }
 .intro aside ul { list-style: none; padding: 0; margin: 1.4rem 0 0; }
 .intro aside li { margin-bottom: 0.3rem; }
-.intro aside img { width: 100%; height: auto; margin-bottom: 1.2rem; filter: grayscale(15%); }
+.intro aside img { width: 100%; height: auto; margin-bottom: 1.2rem; }
 
 .prose { max-width: var(--measure); }
 .prose p { margin: 0 0 1.1rem; }
