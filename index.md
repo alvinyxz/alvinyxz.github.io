@@ -14,7 +14,7 @@ description: Alvin Zhou is an assistant professor at the Hubbard School of Journ
   <ul class="links">
     <li><a href="https://z.umn.edu/Alvin_CV">Curriculum Vitae</a></li>
     <li><a href="https://scholar.google.com/citations?user=_gHXwrsAAAAJ">Google Scholar</a></li>
-    <li><a href="https://cla.umn.edu/about/directory/profile/alvinyxz">Faculty page</a></li>
+    <li><a href="https://cla.umn.edu/about/directory/profile/alvinyxz">Faculty Page</a></li>
   </ul>
   <dl class="roles">
     <dt>Co-Director</dt>
@@ -32,9 +32,9 @@ description: Alvin Zhou is an assistant professor at the Hubbard School of Journ
 
 <div class="prose" markdown="1">
 
-<p class="lede">I study generative AI, computational social science, and strategic communication. My earlier work examined the intersection of the latter two; my current work focuses on generative AI and its differential effects across levels of communicative entities.</p>
+<p class="lede">I am the co-director of the AI and Media (AIM) Lab and an assistant professor at the Hubbard School of Journalism and Mass Communication at the University of Minnesota Twin Cities. I study generative AI, computational social science, and strategic communication.</p>
 
-My work treats generative AI as a technology that enters an existing ecology of messages, organizations, and publics and rearranges the advantages already distributed there, privileging certain messages, benefiting certain organizations, and reshaping what individuals encounter. I study these dynamics with computational methods and causal inference, extending an earlier agenda on information, communication, and organizations, and I also use AI itself as a method alongside these tools.
+My earlier work examined the intersection of the latter two, and my current work focuses on generative AI and its differential effects across levels of communicative entities. My work treats generative AI as a technology that enters an existing ecology of messages, organizations, and publics and rearranges the advantages already distributed there, privileging certain messages, benefiting certain organizations, and reshaping what individuals encounter. I study these dynamics with computational methods and causal inference, extending an earlier agenda on information, communication, and organizations, and I also use AI itself as a method alongside these tools.
 
 Much of this rearrangement plays out in strategic communication, where campaigns, brands, advocacy groups, and government communicators now distribute their messages through the same systems that decide which messages circulate. I ask where those advantages come from and what they mean for prosocial outcomes. This same sociological perspective on communication runs through my earlier work on stakeholder engagement and public relationships as pathways through which organizations change their network ecologies.
 

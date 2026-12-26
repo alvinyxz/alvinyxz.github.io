@@ -5,7 +5,7 @@
   --rule: #e4e2de;
   --accent: #7a0019;
   --measure: 38rem;
-  --side: 15rem;
+  --side: 19rem;
 }
 
 * { box-sizing: border-box; }
@@ -55,7 +55,7 @@ main {
   gap: 2rem;
 }
 .intro aside { font-size: 0.85rem; color: var(--muted); line-height: 1.45; }
-.intro aside img { width: 100%; height: auto; margin-bottom: 1.4rem; }
+.intro aside img { width: 100%; max-width: 15rem; height: auto; margin-bottom: 1.4rem; }
 
 /* Roles: label flush left, details indented beneath */
 .intro aside dl.roles { margin: 0 0 1.4rem; }
@@ -92,7 +92,7 @@ footer {
   justify-content: space-between;
 }
 
-@media (max-width: 760px) {
+@media (max-width: 960px) {
   html { font-size: 17px; }
   .intro { grid-template-columns: 1fr; gap: 1.2rem; }
   .intro aside ul.links { display: flex; flex-wrap: wrap; gap: 0 1.2rem; }
