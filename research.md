@@ -22,7 +22,8 @@ I enjoy working with students and collaborators who bring solid project manageme
 {% comment %} Cards come from _data/papers.yml; the section stays hidden until it has papers. {% endcomment %}
 {% if site.data.papers and site.data.papers.size > 0 %}
 <section class="papers">
-  <h2>Papers</h2>
+  <h2>Selected Papers</h2>
+  <p class="papers-note">See my <a href="https://z.umn.edu/Alvin_CV">CV</a> or <a href="https://scholar.google.com/citations?user=_gHXwrsAAAAJ">Google Scholar</a> for the full list.</p>
   <div class="paper-grid">
   {% for p in site.data.papers %}
     <a class="paper" href="{{ p.url }}">
