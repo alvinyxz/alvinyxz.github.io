@@ -26,3 +26,6 @@ _site/
 
 # macOS
 .DS_Store
+
+# CV source and paper PDFs: local only, never publish
+Zhou_CV/
