@@ -49,7 +49,7 @@ My earlier work developed computational strategic communication as a research ar
     <dd><a href="https://journals.sagepub.com/home/mcq"><em>Management Communication Quarterly</em></a></dd>
   </div>
   <div>
-    <dt>Special Issues Edited</dt>
+    <dt>Special Issues</dt>
     <dd><a href="https://doi.org/10.5117/CCR2026.2.1.ZHOU">Generative AI, <em>Computational Communication Research</em></a></dd>
     <dd><a href="https://doi.org/10.1016/j.pubrev.2024.102496">Computational Strategic Communication, <em>Public Relations Review</em></a></dd>
   </div>
