@@ -34,7 +34,7 @@ My earlier work developed computational strategic communication as a research ar
     <dd><a href="https://ai.umn.edu/">UMN AI Hub</a></dd>
   </div>
   <div>
-    <dt>Affiliated With</dt>
+    <dt>Affiliations</dt>
     <dd><a href="https://cla.umn.edu/political-psychology">Center for the Study of Political Psychology</a></dd>
     <dd><a href="https://hubbardschool.umn.edu/minnesota-journalism-center">Minnesota Journalism Center</a></dd>
     <dd><a href="https://cla.umn.edu/statistics">School of Statistics</a></dd>
