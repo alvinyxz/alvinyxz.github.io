@@ -1,4 +1,10 @@
 # One entry per paper, in display order. Figures go in assets/papers/.
+- title: "Be careful what you prompt for: Generative AI in computational communication research"
+  venue: "Computational Communication Research"
+  year: 2026
+  url: https://doi.org/10.5117/CCR2026.2.1.ZHOU
+  image: genai-ccr.webp
+  alt: "Table of generative AI use cases in research rated promising, ambiguous, or flawed by level of automation"
 - title: "Corporate social responsibility (CSR) versus corporate social advocacy (CSA): Conceptual boundaries, distinct roots, and growing convergence revealed by topic modeling and word embedding"
   venue: "Public Relations Review"
   year: 2026
@@ -53,36 +59,18 @@
   url: https://doi.org/10.1080/00913367.2024.2403613
   image: behavioral-tracking.webp
   alt: "Researcher and participant screens from a behavioral tracking tool"
-- title: "To share or not to share: Examining social media in public relations scholarship"
-  venue: "International Journal of Strategic Communication"
-  year: 2024
-  url: https://doi.org/10.1080/1553118X.2024.2377989
-  image: social-media-pr.webp
-  alt: "Network of social media topics in public relations scholarship"
 - title: "Exploring public relations research topics and inter-cluster dynamics through computational modeling (2010-2020): A study based on two SSCI journals"
   venue: "Journal of Public Relations Research"
   year: 2023
   url: https://doi.org/10.1080/1062726X.2023.2180373
   image: pr-research-map.webp
   alt: "Network of public relations research clusters with strategic management at the center"
-- title: "Finding the path beyond reputation repair: A structural topic modeling analysis of the crisis communication paradigm in public relations"
-  venue: "Public Relations Review"
-  year: 2023
-  url: https://doi.org/10.1016/j.pubrev.2023.102349
-  image: crisis-paradigm.webp
-  alt: "Network of crisis communication topics around SCCT and social media"
 - title: "Mobilizing media attention in the era of networked publics: A contentious publicness framework"
   venue: "Journal of Broadcasting & Electronic Media"
   year: 2023
   url: https://doi.org/10.1080/08838151.2023.2251631
   image: networked-publics.webp
   alt: "Word clouds for four topics about Hong Kong protests and police"
-- title: "Computer mediation vs. dialogic communication: How media affordances affect organization-public relationship building"
-  venue: "Public Relations Review"
-  year: 2022
-  url: https://doi.org/10.1016/j.pubrev.2022.102176
-  image: media-affordances.webp
-  alt: "Correlation matrix of media affordances and dialogic communication measures"
 - title: "Beyond anonymity: Network affordances, under deindividuation, improve social media discussion quality"
   venue: "Journal of Computer-Mediated Communication"
   year: 2022
